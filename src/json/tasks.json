@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Implement user authentication",
+        "status": "todo",
+        "assignee": "Sarah Chen",
+        "createdAt": "2024-01-15",
+        "priority": "high"
+    },
+    {
+        "id": 2,
+        "title": "Create Admin Dashboard",
+        "status": "in_progress",
+        "assignee": "Abed",
+        "createdAt": "2024-01-15",
+        "priority": "high"
+    },
+    {
+        "id": 3,
+        "title": "Frontend",
+        "status": "done",
+        "assignee": "Adam",
+        "createdAt": "2024-01-15",
+        "priority": "high"
+    }
+]

@@ -1,0 +1,11 @@
+.task-block-in_progress {
+    border-inline-start: 3px solid orange;
+}
+
+.task-block-done {
+    border-inline-start: 3px solid rgb(103, 213, 103);
+}
+
+.task-block-todo {
+    border-inline-start: 3px solid rgb(215, 51, 51);
+}

@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    background-color: #eee;
+}
+
+input,
+select {
+    outline: none !important;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-block: 0.5rem;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+.form-control {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 4px;
+    background-color: white;
+}
+
+.required::after {
+    content: ' * ';
+    color: red;
+}
